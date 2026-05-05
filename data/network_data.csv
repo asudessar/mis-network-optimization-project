@@ -1,0 +1,12 @@
+source,target,weight
+Candidate_A,IT_Department,2
+Candidate_A,Marketing,7
+Candidate_A,Project_Management,5
+Candidate_Z,IT_Department,5
+Candidate_Z,Finance,3
+Candidate_Z,Project_Management,4
+Candidate_R,Marketing,2
+Candidate_R,Finance,6
+Candidate_E,Project_Management,1
+Candidate_E,Marketing,8
+

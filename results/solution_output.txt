@@ -1,0 +1,6 @@
+Intern - Department Optimization Results:
+----------------------------------------
+Match: Candidate_Z <---> Finance
+Match: Candidate_R <---> Marketing
+Match: Candidate_A <---> IT_Department
+Match: Candidate_E <---> Project_Management
